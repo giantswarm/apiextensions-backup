@@ -4,7 +4,7 @@ go 1.26.0
 
 toolchain go1.27.4
 
-require sigs.k8s.io/controller-tools v0.23.0
+require sigs.k8s.io/controller-tools v0.23.0 // indirect
 
 require (
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
@@ -59,3 +59,5 @@ require (
 	sigs.k8s.io/structured-merge-diff/v6 v6.4.2 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
+
+tool sigs.k8s.io/controller-tools/cmd/controller-gen

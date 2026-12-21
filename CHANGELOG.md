@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Go: Update dependencies.
+- Track controller-gen with a `tool` directive in `hack/tools/controller-gen/go.mod` instead of `tools.go`, so the nested Go modules check can see it is a tools-only module.
 
 ## [0.3.1] - 2025-03-27
 
